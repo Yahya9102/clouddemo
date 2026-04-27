@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: kubernetes-demo-lb
   annotations:
-    service.beta.kubernetes.io/aws-load-balancer-schema: internet-facing
+    service.beta.kubernetes.io/aws-load-balancer-scheme: internet-facing
 spec:
   type: LoadBalancer
   selector:
